@@ -81,7 +81,7 @@
 
   /* ---------- hero ---------- */
   .hero{padding:58px 0 26px}
-  .hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:52px;align-items:center}
+  .hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
   .kicker{
     display:inline-flex;align-items:center;gap:10px;font-size:11.5px;letter-spacing:.2em;
     color:var(--accent-deep);text-transform:uppercase;margin:0 0 18px;font-weight:500;
@@ -102,15 +102,20 @@
 
   .profile-card{
     background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
-    padding:26px;box-shadow:var(--shadow);
+    padding:18px 18px 20px;box-shadow:var(--shadow);
   }
-  .avatar{
-    width:56px;height:56px;border-radius:50%;background:var(--accent-soft);color:var(--accent-deep);
-    display:grid;place-items:center;font-family:var(--serif);font-size:25px;font-weight:600;
-    margin-bottom:14px;
+  .p-photo{
+    margin:0 0 18px;border-radius:16px;overflow:hidden;
+    aspect-ratio:4/5;background:linear-gradient(160deg,var(--accent-soft),var(--bg-deep));
+    box-shadow:0 12px 26px -22px rgba(74,56,42,.7);
   }
+  .p-photo img{
+    display:block;width:100%;height:100%;
+    object-fit:cover;object-position:center 18%;
+  }
+  .p-body{padding:0 6px}
   .profile-card .pname{font-family:var(--serif);font-size:21px;font-weight:600;margin:0}
-  .profile-card .prole{font-size:12.5px;color:var(--ink-faint);margin:2px 0 18px;letter-spacing:.02em}
+  .profile-card .prole{font-size:12.5px;color:var(--ink-faint);margin:2px 0 16px;letter-spacing:.02em}
   .kv{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-top:1px dashed var(--line);font-size:13.5px}
   .kv dt{color:var(--ink-faint);margin:0;white-space:nowrap}
   .kv dd{margin:0;text-align:right;color:var(--ink)}
@@ -259,7 +264,8 @@
   /* ---------- responsive ---------- */
   @media (max-width:900px){
     .hero-grid{grid-template-columns:1fr;gap:30px}
-    .profile-card{max-width:460px}
+    .profile-card{max-width:460px;width:100%}
+    .p-photo{margin-left:auto;margin-right:auto}
     .dlv-grid{grid-template-columns:1fr}
     .stats{grid-template-columns:1fr 1fr}
     ol.steps{grid-template-columns:1fr;gap:16px}
@@ -275,7 +281,9 @@
     .lang-switch button{padding:6px 9px;font-size:12px}
     .hero{padding:38px 0 18px}
     section{padding:40px 0}
-    .profile-card{padding:22px}
+    .profile-card{padding:14px 14px 18px}
+    .p-body{padding:0 4px}
+    .p-photo{margin-bottom:14px;border-radius:14px}
     .ch-card,.offer-card,.dlv,.stat{padding:20px}
     table{min-width:0;font-size:13px}
     thead th,tbody th,tbody td{padding:11px 10px}
@@ -299,11 +307,14 @@
     .sec-head{page-break-after:avoid;break-after:avoid}
     /* keep every block whole, but let the flow fill each page */
     .card,.offer-card,.dlv,.stat,.conv-card,.conv-why,.contact-card,.profile-card,.table-wrap,ol.steps li,.flow{page-break-inside:avoid;break-inside:avoid}
-    .hero-grid{gap:26px}
-    .profile-card{padding:16px 18px}
-    .profile-card .pname{font-size:17pt}
-    .kv{padding:4px 0}
-    .kv.big dd{font-size:15pt}
+    .hero-grid{grid-template-columns:1fr 84mm;gap:8mm;align-items:start}
+    .profile-card{padding:3mm 3mm 4mm;border-radius:4mm}
+    .p-photo{margin:0 0 3mm;border-radius:3mm;box-shadow:none;max-width:none}
+    .p-body{padding:0 1mm}
+    .profile-card .pname{font-size:12.5pt}
+    .profile-card .prole{font-size:7.5pt;margin:0 0 2.5mm}
+    .kv{padding:2.5px 0;font-size:7.8pt}
+    .kv.big dd{font-size:11.5pt}
     .contact-grid{grid-template-columns:1fr 1fr;page-break-inside:avoid;break-inside:avoid;gap:12px}
     .dlv-grid{grid-template-columns:1fr 1fr;gap:12px}
     .ch-card,.offer-card,.dlv,.stat,.contact-card{padding:16px 18px}
@@ -370,7 +381,10 @@
       </div>
 
       <aside class="profile-card reveal">
-        <div class="avatar" aria-hidden="true">モ</div>
+        <figure class="p-photo">
+          <img id="pPhoto" src="assets/family_profile.jpg" alt="モンダ（Monda）一家の写真" width="557" height="758" decoding="async">
+        </figure>
+        <div class="p-body">
         <p class="pname" data-i18n="card.name">モンダ（Monda）</p>
         <p class="prole" data-i18n="card.role">旅行ブロガー ／ Instagramクリエイター</p>
         <dl>
@@ -381,6 +395,7 @@
           <div class="kv big"><dt data-i18n="card.stat1">ブログのお隣さん</dt><dd>296</dd></div>
           <div class="kv big"><dt data-i18n="card.stat2">Instagram</dt><dd>5,354</dd></div>
         </dl>
+        </div>
       </aside>
     </div>
   </div>
@@ -698,6 +713,7 @@
       "hero.chip3": "아기 동반 가족 여행",
       "hero.chip4": "제휴 예약 전환 <strong>364만 원+</strong>",
       "card.name": "몬다 (Monda)",
+      "photo.alt": "몬다(Monda) 가족사진",
       "card.role": "여행 블로거 ／ 인스타그램 크리에이터",
       "card.base.label": "활동지",
       "card.base.value": "대한민국 서울",
@@ -851,6 +867,7 @@
       "hero.chip3": "Family travel with a baby",
       "hero.chip4": "<strong>KRW 3.65M+</strong> in confirmed bookings",
       "card.name": "Monda",
+      "photo.alt": "Monda with her family",
       "card.role": "Travel blogger ／ Instagram creator",
       "card.base.label": "Based in",
       "card.base.value": "Seoul, Korea",
@@ -1007,9 +1024,12 @@
   nodes.forEach(function(n){ jaHTML[n.getAttribute('data-i18n')] = n.innerHTML; });
 
   var buttons = Array.prototype.slice.call(document.querySelectorAll('.lang-switch button'));
+  var photoEl = document.getElementById('pPhoto');
+  var ALT_JA = photoEl ? photoEl.getAttribute('alt') : '';
 
   function apply(lang){
     var dict = I18N[lang] || {};
+    if (photoEl) photoEl.setAttribute('alt', (lang === 'ja') ? ALT_JA : (dict['photo.alt'] || ALT_JA));
     nodes.forEach(function(n){
       var key = n.getAttribute('data-i18n');
       var val = (lang === 'ja') ? jaHTML[key] : (dict[key] !== undefined ? dict[key] : jaHTML[key]);
