@@ -166,6 +166,7 @@
 
   /* table */
   .table-wrap{margin-top:24px;border:1px solid var(--line);border-radius:18px;background:#fff;overflow-x:auto;box-shadow:var(--shadow)}
+  table caption.cmp-cap{caption-side:top;text-align:left;font-size:12px;letter-spacing:.08em;color:var(--ink-faint);padding:14px 16px 0}
   table{width:100%;border-collapse:collapse;font-size:14px;min-width:520px}
   thead th{
     background:#FCF9F4;font-size:12px;letter-spacing:.08em;color:var(--ink-soft);font-weight:700;
@@ -306,6 +307,21 @@
     .contact-grid{grid-template-columns:1fr 1fr;page-break-inside:avoid;break-inside:avoid;gap:12px}
     .dlv-grid{grid-template-columns:1fr 1fr;gap:12px}
     .ch-card,.offer-card,.dlv,.stat,.contact-card{padding:16px 18px}
+    .stats{grid-template-columns:repeat(3,1fr);gap:10px}
+    .stats-sub{grid-template-columns:1fr 1fr;margin-top:10px}
+    .stats .stat{padding:12px 14px}
+    .stat b{font-size:16pt}
+    .stats-sub .stat b{font-size:13pt}
+    .stat span{font-size:8pt;margin-top:3px}
+    .conv .grid-2{grid-template-columns:1fr 1fr;gap:12px}
+    .conv-why{font-size:8.5pt;padding:10px 12px;margin-bottom:12px;line-height:1.7}
+    .conv-card{padding:12px 14px}
+    .conv-big{font-size:16pt}
+    .conv-sub{font-size:8pt;margin:2px 0 10px}
+    .conv-cap{font-size:7.5pt;margin-bottom:6px}
+    .bars{height:62px}
+    .conv-note{font-size:7.5pt;margin-top:8px;padding-top:8px}
+    .dlv{padding:12px 14px}
     .card,.offer-card,.stat,.table-wrap,.profile-card{box-shadow:none}
     .js .reveal{opacity:1 !important;transform:none !important}
     .contact-card:hover,.btn:hover{transform:none}
@@ -459,6 +475,7 @@
 
       <div class="table-wrap reveal">
         <table>
+          <caption class="cmp-cap" data-i18n="cmp.cap">宿泊・お食事の比較表</caption>
           <thead>
             <tr>
               <th data-i18n="cmp.item">項目</th>
@@ -730,6 +747,7 @@
       "dine.give2": "인스타그램 릴스 (9:16) 및 계정 태그",
       "dine.give3": "위치 정보(지도 태그) 포함 네이버 클립 숏폼 영상",
       "cmp.item": "항목",
+      "cmp.cap": "숙박·식사 비교표",
       "cmp.h1": "🏨 숙소",
       "cmp.h2": "🍽️ 음식점",
       "cmp.r1": "협찬 요청",
@@ -882,6 +900,7 @@
       "dine.give2": "An Instagram Reel (9:16) with your account tagged",
       "dine.give3": "A Naver Clip short video with a location (map) tag",
       "cmp.item": "Item",
+      "cmp.cap": "Accommodation and dining at a glance",
       "cmp.h1": "🏨 Accommodation",
       "cmp.h2": "🍽️ Dining",
       "cmp.r1": "What I would ask",
