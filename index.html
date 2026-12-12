@@ -260,21 +260,33 @@
 
   /* ---------- print ---------- */
   @media print{
-    @page{margin:15mm}
-    body{background:#fff;font-size:10.5pt;line-height:1.65}
+    @page{margin:14mm}
+    body{background:#fff;font-size:10pt;line-height:1.6}
     .topbar{position:static;background:#fff;backdrop-filter:none;-webkit-backdrop-filter:none}
     .lang-switch,.print-btn{display:none}
-    .topbar-in{padding:0 0 8px}
-    .hero{padding:16px 0 6px}
-    section{padding:18px 0;page-break-inside:avoid}
+    .topbar-in{padding:0 0 6px}
+    .hero{padding:10px 0 4px}
+    section{padding:14px 0;page-break-inside:auto;break-inside:auto}
+    .sec-head{page-break-after:avoid;break-after:avoid}
+    /* keep every block whole, but let the flow fill each page */
+    .card,.offer-card,.dlv,.stat,.contact-card,.profile-card,.table-wrap,ol.steps li,.flow{page-break-inside:avoid;break-inside:avoid}
+    .hero-grid{gap:26px}
+    .profile-card{padding:16px 18px}
+    .profile-card .pname{font-size:17pt}
+    .kv{padding:4px 0}
+    .kv.big dd{font-size:15pt}
+    .grid-2{gap:12px}
+    .ch-card,.offer-card,.dlv,.stat,.contact-card{padding:16px 18px}
     .card,.offer-card,.stat,.table-wrap,.profile-card{box-shadow:none}
     .js .reveal{opacity:1 !important;transform:none !important}
     .contact-card:hover,.btn:hover{transform:none}
-    h1{font-size:22pt}
-    h2{font-size:14pt;page-break-after:avoid}
+    h1{font-size:20pt;margin-bottom:12px}
+    h2{font-size:13pt;page-break-after:avoid;break-after:avoid}
+    .sec-lead,.hero-lead{font-size:9.5pt}
     .table-wrap{overflow:visible}
-    table{min-width:0}
-    footer{page-break-inside:avoid}
+    table{min-width:0;font-size:9pt}
+    .note{font-size:8.5pt}
+    footer{page-break-inside:avoid;break-inside:avoid;margin-top:10px;padding:14px 0 0}
     a{text-decoration:none}
   }
 </style>
