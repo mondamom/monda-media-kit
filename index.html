@@ -201,7 +201,10 @@
   ol.steps .sd{display:block;font-size:12.5px;color:var(--ink-soft);line-height:1.7}
 
   /* numbers */
-  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .stats-sub{grid-template-columns:1fr 1fr;margin-top:14px}
+  .stats-sub .stat b{font-size:clamp(22px,2.6vw,26px)}
+  .stats-sub .stat{padding:18px 22px}
   .stat{padding:22px;text-align:left}
   .stat b{display:block;font-family:var(--serif);font-size:clamp(26px,3.4vw,34px);font-weight:600;color:var(--accent-deep);line-height:1.2}
   .stat span{display:block;font-size:12.5px;color:var(--ink-soft);margin-top:6px;line-height:1.6}
@@ -563,8 +566,11 @@
         <p class="sec-lead" data-i18n="sec.stats.lead">フォロワー数だけでなく、記事から実際に生まれた「予約」の実績もご覧ください。</p>
       </div>
       <div class="stats">
-        <div class="card stat reveal"><b>296</b><span data-i18n="s1">ブログのお隣さん（Naverブログ）</span></div>
+        <div class="card stat reveal"><b data-i18n="s5n">364万ウォン+</b><span data-i18n="s5">提携予約の確定取引額（2026年8〜11月／ヨギオテほか）</span></div>
+        <div class="card stat reveal"><b data-i18n="s6n">90万ウォン+</b><span data-i18n="s6">MyRealTrip Partners 累計精算額（旅行予定14件）</span></div>
         <div class="card stat reveal"><b>5,354</b><span data-i18n="s2">Instagramフォロワー</span></div>
+      </div>
+      <div class="stats stats-sub">
         <div class="card stat reveal"><b data-i18n="s3n">1位</b><span data-i18n="s3">グアム・リゾート比較記事（ブログ全体）</span></div>
         <div class="card stat reveal"><b data-i18n="s4n">1位</b><span data-i18n="s4">香港ホテル記事（日間流入）</span></div>
       </div>
@@ -620,9 +626,21 @@
       <div class="sec-head reveal">
         <p class="sec-label">05 — Contact</p>
         <h2 data-i18n="sec.contact.title">お問い合わせ</h2>
-        <p class="sec-lead" data-i18n="sec.contact.lead">ご協賛のご検討、まずはお気軽にご連絡ください。日程や条件は、こちらからご相談にあがります。</p>
+        <p class="sec-lead" data-i18n="sec.contact.lead">ご協賛のご検討、まずはメールかInstagramのDMでお気軽にご連絡ください。日程や条件は、こちらからご相談にあがります。</p>
       </div>
       <div class="contact-grid">
+        <a class="card contact-card reveal" href="mailto:bomin0403@naver.com">
+          <span class="cp">Email ／ Naver</span>
+          <span class="cn">bomin0403@naver.com</span>
+          <span class="ch" data-i18n="contact.mail1">Naverメールでお問い合わせ</span>
+          <span class="go" data-i18n="contact.mailgo">メールを書く ↗</span>
+        </a>
+        <a class="card contact-card reveal" href="mailto:tonprintemps@gmail.com">
+          <span class="cp">Email ／ Gmail</span>
+          <span class="cn">tonprintemps@gmail.com</span>
+          <span class="ch" data-i18n="contact.mail2">Gmailでお問い合わせ</span>
+          <span class="go" data-i18n="contact.mailgo">メールを書く ↗</span>
+        </a>
         <a class="card contact-card reveal" href="https://www.instagram.com/mondxdia" target="_blank" rel="noopener">
           <span class="cp">Instagram Direct Message</span>
           <span class="cn">@mondxdia</span>
@@ -783,14 +801,21 @@
       "conv.b.note": "1년 내내 예약이 꾸준히 이어지고 있다는 것을 보여 주는, 파트너 정산 실적입니다.",
       "conv.note": "※ 확정 거래액은 제휴 예약 사이트에서 이 채널의 소개 링크를 통해 성사된 예약 금액의 합계입니다(숙소 매출 그 자체는 아닙니다). 엔화 환산은 100엔 = 816.53원(2026년 12월 11일) 기준 참고값입니다.",
       "s1": "블로그 이웃 (네이버 블로그)",
+      "s5n": "364만 원+",
+      "s5": "제휴 확정 거래액 (2026년 8~11월 · 세시간전 기준)",
+      "s6n": "90만 원+",
+      "s6": "마이리얼트립 파트너스 누적 정산 (예정 14건)",
       "s2": "인스타그램 팔로워",
       "s3n": "1위",
       "s3": "괌 리조트 비교 글 (블로그 전체 1위)",
       "s4n": "1위",
       "s4": "홍콩 호텔 글 (일간 유입 1위)",
-      "s.note": "※ 팔로워·순위 수치는 2026년 12월 기준입니다.",
+      "s.note": "※ 수치는 2026년 12월 기준입니다.",
       "sec.contact.title": "문의",
-      "sec.contact.lead": "협찬 검토를 위해 먼저 편하게 연락 주세요. 일정과 조건은 저희가 먼저 여쭙겠습니다.",
+      "sec.contact.lead": "협찬 검토를 위해 먼저 메일이나 인스타그램 DM으로 편하게 연락 주세요. 일정과 조건은 저희가 먼저 여쭙겠습니다.",
+      "contact.mail1": "네이버 메일로 문의",
+      "contact.mail2": "지메일로 문의",
+      "contact.mailgo": "메일 쓰기 ↗",
       "contact.ig": "인스타그램 DM으로 문의",
       "contact.go": "DM 열기 ↗",
       "contact.go2": "블로그 열기 ↗",
@@ -928,14 +953,21 @@
       "conv.b.note": "Partner settlement that shows bookings have kept coming in throughout the year.",
       "conv.note": "Confirmed booking value is the total of reservations made through this channel's referral links on partner booking sites; it is not the property's own revenue. Yen figures are a reference conversion at ¥100 = ₩816.53 (11 Dec 2026).",
       "s1": "Blog neighbors (Naver Blog)",
+      "s5n": "₩3.65M+",
+      "s5": "Confirmed booking value (Aug–Nov 2026, Yeogi Eottae etc.)",
+      "s6n": "₩0.9M+",
+      "s6": "MyRealTrip Partners cumulative settlement (14 upcoming)",
       "s2": "Instagram followers",
       "s3n": "No.1",
       "s3": "Guam resort comparison (No. 1 across the blog)",
       "s4n": "No.1",
       "s4": "Hong Kong hotel article (No. 1 in daily traffic)",
-      "s.note": "Follower and ranking figures as of December 2026.",
+      "s.note": "All figures as of December 2026.",
       "sec.contact.title": "Contact",
-      "sec.contact.lead": "If you would like to consider a collaboration, please get in touch. I am happy to take the lead on dates and details.",
+      "sec.contact.lead": "If you would like to consider a collaboration, please email me or send an Instagram DM. I am happy to take the lead on dates and details.",
+      "contact.mail1": "Contact by Naver Mail",
+      "contact.mail2": "Contact by Gmail",
+      "contact.mailgo": "Write an email ↗",
       "contact.ig": "Contact me by Instagram DM",
       "contact.go": "Open DM ↗",
       "contact.go2": "Open the blog ↗",
