@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MONDA ｜ 福岡 宿泊・お食事 ご協賛のご提案</title>
-<meta name="description" content="韓国の旅行ブロガー／Instagramクリエイター「モンダ（Monda）」による、2027年4月 福岡訪問に向けた宿泊・お食事のご協賛提案（メディアキット）。">
+<meta name="description" content="韓国の旅行ブロガー／Instagramクリエイター「モンダ（Monda）」による、2027年4月 福岡訪問に向けた宿泊・お食事のご協賛提案（メディアキット）。提携予約サイトでの確定取引額は364万ウォン（2026年8〜11月）。">
 <meta property="og:type" content="website">
 <meta property="og:title" content="MONDA ｜ 福岡 宿泊・お食事 ご協賛のご提案">
-<meta property="og:description" content="2027年4月、福岡へ家族旅行。Naverブログ（お隣さん296名）とInstagram（5,354フォロワー）で、宿泊・お食事をご紹介します。">
+<meta property="og:description" content="2027年4月、福岡へ家族旅行。Naverブログ（お隣さん296名）とInstagram（5,354フォロワー）で、宿泊・お食事をご紹介します。提携予約の確定取引額は364万ウォン（2026年8〜11月）。">
 <meta name="theme-color" content="#FAF6EF">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23C0705B'/%3E%3Ctext x='50' y='70' font-size='56' font-family='serif' text-anchor='middle' fill='%23FBF6EF'%3EM%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -207,6 +207,29 @@
   .stat span{display:block;font-size:12.5px;color:var(--ink-soft);margin-top:6px;line-height:1.6}
   .note{font-size:12px;color:var(--ink-faint);margin:14px 0 0}
 
+  /* conversion / track record */
+  .conv{margin-top:30px}
+  .conv-head{max-width:58em;margin-bottom:18px}
+  .conv-head h3{font-family:var(--serif);font-size:clamp(18px,2.3vw,22px);font-weight:600;margin:0 0 8px;letter-spacing:.01em}
+  .conv-head p{margin:0;color:var(--ink-soft);font-size:14.5px}
+  .conv-why{background:var(--accent-soft);border-radius:16px;padding:16px 20px;margin:0 0 20px;font-size:14px;color:#7A5346;line-height:1.85;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .conv-card{padding:26px;display:flex;flex-direction:column}
+  .conv-kicker{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin:0 0 10px}
+  .conv-big{font-family:var(--serif);font-size:clamp(27px,3.5vw,34px);font-weight:600;color:var(--accent-deep);line-height:1.15;margin:0}
+  .conv-sub{font-size:12.5px;color:var(--ink-faint);margin:5px 0 18px}
+  .conv-cap{font-size:11px;letter-spacing:.12em;color:var(--ink-faint);text-transform:uppercase;margin:0 0 10px}
+  .bars{display:flex;align-items:flex-end;gap:12px;height:92px;padding:0 4px;border-bottom:1px solid var(--line)}
+  .bar{flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center}
+  .bar em{font-style:normal;font-size:10.5px;color:var(--ink-soft);margin-bottom:5px;line-height:1}
+  .bar i{display:block;width:100%;border-radius:7px 7px 0 0;background:linear-gradient(180deg,#D9A08A,#BF7059);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .bar-labels{display:flex;gap:12px;padding:6px 4px 0}
+  .bar-labels span{flex:1;text-align:center;font-size:11px;color:var(--ink-faint)}
+  .conv-list{list-style:none;margin:0;padding:0;font-size:13.5px;color:var(--ink-soft)}
+  .conv-list li{display:flex;justify-content:space-between;gap:14px;padding:10px 0;border-top:1px dashed var(--line)}
+  .conv-list li b{color:var(--accent-deep);font-weight:700;white-space:nowrap}
+  .conv-note{font-size:12.5px;color:var(--ink-soft);margin:14px 0 0;line-height:1.75}
+  .conv-card .conv-note{border-top:1px dashed var(--line);padding-top:12px;margin-top:auto}
+
   /* contact */
   .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:6px}
   .contact-card{padding:24px;text-decoration:none;display:flex;flex-direction:column;gap:4px;transition:transform .2s ease, border-color .2s ease}
@@ -270,7 +293,7 @@
     section{padding:14px 0;page-break-inside:auto;break-inside:auto}
     .sec-head{page-break-after:avoid;break-after:avoid}
     /* keep every block whole, but let the flow fill each page */
-    .card,.offer-card,.dlv,.stat,.contact-card,.profile-card,.table-wrap,ol.steps li,.flow{page-break-inside:avoid;break-inside:avoid}
+    .card,.offer-card,.dlv,.stat,.conv-card,.conv-why,.contact-card,.profile-card,.table-wrap,ol.steps li,.flow{page-break-inside:avoid;break-inside:avoid}
     .hero-grid{gap:26px}
     .profile-card{padding:16px 18px}
     .profile-card .pname{font-size:17pt}
@@ -321,6 +344,7 @@
           <li data-i18n="hero.chip1">ブログのお隣さん <strong>296</strong>名</li>
           <li data-i18n="hero.chip2">Instagram <strong>5,354</strong>フォロワー</li>
           <li data-i18n="hero.chip3">子ども連れ家族旅行</li>
+          <li data-i18n="hero.chip4">予約転換実績 <strong>364万ウォン+</strong></li>
         </ul>
       </div>
 
@@ -523,6 +547,7 @@
       <div class="sec-head reveal">
         <p class="sec-label">04 — Numbers</p>
         <h2 data-i18n="sec.stats.title">数値と実績</h2>
+        <p class="sec-lead" data-i18n="sec.stats.lead">フォロワー数だけでなく、記事から実際に生まれた「予約」の実績もご覧ください。</p>
       </div>
       <div class="stats">
         <div class="card stat reveal"><b>296</b><span data-i18n="s1">ブログのお隣さん（Naverブログ）</span></div>
@@ -530,7 +555,49 @@
         <div class="card stat reveal"><b data-i18n="s3n">1位</b><span data-i18n="s3">グアム・リゾート比較記事（ブログ全体）</span></div>
         <div class="card stat reveal"><b data-i18n="s4n">1位</b><span data-i18n="s4">香港ホテル記事（日間流入）</span></div>
       </div>
-      <p class="note" data-i18n="s.note">※ 数値はいずれも2026年12月時点のものです。</p>
+
+      <div class="conv reveal">
+        <div class="conv-head">
+          <p class="conv-kicker" data-i18n="conv.kicker">予約転換の実績 ／ 2026</p>
+          <h3 data-i18n="conv.title">紹介した記事から、実際の予約が生まれています。</h3>
+          <p data-i18n="conv.lead">宿泊・アクティビティの予約サイトと提携し、記事内のリンクから確定した予約の実績です。フォロワー数だけでは見えない「予約につながる力」としてご覧ください。</p>
+        </div>
+        <p class="conv-why" data-i18n="conv.why">お隣さん（フォロワー）296名という数字は決して大きくありません。それでも予約につながりやすいのは、宿泊先を実際に探している方に必要な情報——所在地と周りの動きやすさ、客室の構成（ベッド・広さ）、実際の料金比較——を、1本の記事に整理してまとめているからです。</p>
+        <div class="grid-2">
+          <article class="card conv-card">
+            <p class="conv-kicker" data-i18n="conv.a.kicker">韓国OTA提携（ヨギオテ ほか）</p>
+            <p class="conv-big" data-i18n="conv.a.value">₩3,646,650</p>
+            <p class="conv-sub" data-i18n="conv.a.sub">確定取引額 ／ 2026年8月〜11月（4か月）</p>
+            <p class="conv-cap" data-i18n="conv.a.cap">月別の確定取引額（単位：万ウォン）</p>
+            <div class="bars" aria-hidden="true">
+              <div class="bar"><em>19.6</em><i style="height:14%"></i></div>
+              <div class="bar"><em>109.1</em><i style="height:76%"></i></div>
+              <div class="bar"><em>92.2</em><i style="height:64%"></i></div>
+              <div class="bar"><em>143.9</em><i style="height:100%"></i></div>
+            </div>
+            <div class="bar-labels" aria-hidden="true">
+              <span data-i18n="conv.m8">8月</span>
+              <span data-i18n="conv.m9">9月</span>
+              <span data-i18n="conv.m10">10月</span>
+              <span data-i18n="conv.m11">11月</span>
+            </div>
+            <p class="conv-note" data-i18n="conv.a.note">4か月で約7.4倍に拡大（19.6万 → 143.9万ウォン）。約45万円相当（参考）。</p>
+          </article>
+          <article class="card conv-card">
+            <p class="conv-kicker" data-i18n="conv.b.kicker">MyRealTrip Partners（韓国OTA）</p>
+            <p class="conv-big" data-i18n="conv.b.value">₩903,644</p>
+            <p class="conv-sub" data-i18n="conv.b.sub">累計精算額 ／ 2026年1月〜現在</p>
+            <ul class="conv-list">
+              <li><span data-i18n="conv.b.l1">旅行予定</span><b data-i18n="conv.b.v1">14件・70,085ウォン</b></li>
+              <li><span data-i18n="conv.b.l2">今月のキャンセル・返金</span><b data-i18n="conv.b.v2">0件</b></li>
+            </ul>
+            <p class="conv-note" data-i18n="conv.b.note">1年を通じて予約が継続的に発生していることを示す、パートナー報酬としての実績です。</p>
+          </article>
+        </div>
+        <p class="note" data-i18n="conv.note">※ 確定取引額は、提携する予約サイトで当方の紹介リンクを経由して成立した予約金額の合計です（宿泊施設の売上そのものではありません）。円換算は100円＝816.53ウォン（2026年12月11日）による参考値です。</p>
+      </div>
+
+      <p class="note" data-i18n="s.note">※ フォロワー数・ランキングは2026年12月時点のものです。</p>
     </div>
   </section>
 
@@ -580,6 +647,7 @@
       "hero.chip1": "블로그 이웃 <strong>296</strong>명",
       "hero.chip2": "인스타그램 <strong>5,354</strong> 팔로워",
       "hero.chip3": "아기 동반 가족 여행",
+      "hero.chip4": "제휴 예약 전환 <strong>364만 원+</strong>",
       "card.name": "몬다 (Monda)",
       "card.role": "여행 블로거 ／ 인스타그램 크리에이터",
       "card.base.label": "활동지",
@@ -671,13 +739,36 @@
       "flow.5t": "공개 · 공유",
       "flow.5d": "블로그와 인스타그램에 공개하고 링크를 보내드립니다.",
       "sec.stats.title": "숫자와 실적",
+      "sec.stats.lead": "팔로워 수뿐 아니라, 글이 실제로 만들어 낸 ‘예약’ 실적도 함께 봐 주세요.",
+      "conv.kicker": "제휴 전환 실적 ／ 2026",
+      "conv.title": "소개한 글에서 실제 예약이 나오고 있습니다.",
+      "conv.lead": "숙소·액티비티 예약 플랫폼과 제휴해, 글 안의 링크로 확정된 예약 실적입니다. 팔로워 수만으로는 보이지 않는 ‘예약으로 이어지는 힘’으로 봐 주세요.",
+      "conv.why": "블로그 이웃 296명은 결코 큰 숫자가 아닙니다. 그런데도 예약으로 이어지는 비율이 높은 이유는, 숙소를 실제로 찾는 분들에게 꼭 필요한 정보 — 위치와 주변 이동, 객실 구성(침대·넓이), 실제 요금 비교 — 를 한 편의 글에 정리해 드리기 때문입니다.",
+      "conv.a.kicker": "국내 OTA 제휴 (여기어때 등)",
+      "conv.a.value": "3,646,650원",
+      "conv.a.sub": "확정 거래액 ／ 2026년 8~11월 (4개월)",
+      "conv.a.cap": "월별 확정 거래액 (단위: 만 원)",
+      "conv.m8": "8월",
+      "conv.m9": "9월",
+      "conv.m10": "10월",
+      "conv.m11": "11월",
+      "conv.a.note": "4개월 만에 약 7.4배로 확대 (19.6만 → 143.9만 원). 약 45만 엔 상당(참고).",
+      "conv.b.kicker": "마이리얼트립 파트너스 (국내 OTA)",
+      "conv.b.value": "903,644원",
+      "conv.b.sub": "누적 정산액 ／ 2026년 1월~현재",
+      "conv.b.l1": "여행 예정",
+      "conv.b.v1": "14건 · 70,085원",
+      "conv.b.l2": "이번 달 취소·환불",
+      "conv.b.v2": "0건",
+      "conv.b.note": "1년 내내 예약이 꾸준히 이어지고 있다는 것을 보여 주는, 파트너 정산 실적입니다.",
+      "conv.note": "※ 확정 거래액은 제휴 예약 사이트에서 이 채널의 소개 링크를 통해 성사된 예약 금액의 합계입니다(숙소 매출 그 자체는 아닙니다). 엔화 환산은 100엔 = 816.53원(2026년 12월 11일) 기준 참고값입니다.",
       "s1": "블로그 이웃 (네이버 블로그)",
       "s2": "인스타그램 팔로워",
       "s3n": "1위",
       "s3": "괌 리조트 비교 글 (블로그 전체 1위)",
       "s4n": "1위",
       "s4": "홍콩 호텔 글 (일간 유입 1위)",
-      "s.note": "※ 모든 수치는 2026년 12월 기준입니다.",
+      "s.note": "※ 팔로워·순위 수치는 2026년 12월 기준입니다.",
       "sec.contact.title": "문의",
       "sec.contact.lead": "협찬 검토를 위해 먼저 편하게 연락 주세요. 일정과 조건은 저희가 먼저 여쭙겠습니다.",
       "contact.ig": "인스타그램 DM으로 문의",
@@ -694,6 +785,7 @@
       "hero.chip1": "<strong>296</strong> blog neighbors",
       "hero.chip2": "<strong>5,354</strong> Instagram followers",
       "hero.chip3": "Family travel with a baby",
+      "hero.chip4": "<strong>₩3.65M+</strong> in confirmed bookings",
       "card.name": "Monda",
       "card.role": "Travel blogger ／ Instagram creator",
       "card.base.label": "Based in",
@@ -785,13 +877,36 @@
       "flow.5t": "Publish and share",
       "flow.5d": "I publish on the blog and Instagram and send you the links.",
       "sec.stats.title": "Numbers",
+      "sec.stats.lead": "Beyond follower counts: the bookings my articles have actually produced.",
+      "conv.kicker": "Booking conversion ／ 2026",
+      "conv.title": "Readers book through these articles.",
+      "conv.lead": "Confirmed bookings made through the affiliate links in my articles, with Korean accommodation and activity booking platforms — proof of booking power that follower counts alone do not show.",
+      "conv.why": "296 blog neighbors is not a large number. What makes the articles convert is that each one gathers exactly what someone actually searching for a stay needs: the location and how easy it is to get around, the room layout (beds, size), and a real price comparison.",
+      "conv.a.kicker": "Korean OTA affiliates (Yeogi Eottae and others)",
+      "conv.a.value": "₩3,646,650",
+      "conv.a.sub": "Confirmed booking value ／ Aug–Nov 2026 (4 months)",
+      "conv.a.cap": "Monthly confirmed booking value (unit: ₩10,000)",
+      "conv.m8": "Aug",
+      "conv.m9": "Sep",
+      "conv.m10": "Oct",
+      "conv.m11": "Nov",
+      "conv.a.note": "Up about 7.4× in four months (₩195,568 → ₩1,438,752). ≈ ¥447,000 at the reference rate.",
+      "conv.b.kicker": "MyRealTrip Partners (Korean OTA)",
+      "conv.b.value": "₩903,644",
+      "conv.b.sub": "Cumulative partner settlement ／ Jan 2026 – present",
+      "conv.b.l1": "Upcoming trips",
+      "conv.b.v1": "14 · ₩70,085",
+      "conv.b.l2": "Cancellations / refunds this month",
+      "conv.b.v2": "0",
+      "conv.b.note": "Partner settlement that shows bookings have kept coming in throughout the year.",
+      "conv.note": "Confirmed booking value is the total of reservations made through this channel's referral links on partner booking sites; it is not the property's own revenue. Yen figures are a reference conversion at ¥100 = ₩816.53 (11 Dec 2026).",
       "s1": "Blog neighbors (Naver Blog)",
       "s2": "Instagram followers",
       "s3n": "No.1",
       "s3": "Guam resort comparison (No. 1 across the blog)",
       "s4n": "No.1",
       "s4": "Hong Kong hotel article (No. 1 in daily traffic)",
-      "s.note": "All figures as of December 2026.",
+      "s.note": "Follower and ranking figures as of December 2026.",
       "sec.contact.title": "Contact",
       "sec.contact.lead": "If you would like to consider a collaboration, please get in touch. I am happy to take the lead on dates and details.",
       "contact.ig": "Contact me by Instagram DM",
