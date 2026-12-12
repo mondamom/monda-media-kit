@@ -104,7 +104,7 @@
     background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
     padding:22px 22px 18px;box-shadow:var(--shadow);
   }
-  .p-head{display:flex;align-items:center;gap:14px;margin-bottom:14px}
+  .p-head{display:flex;align-items:center;gap:14px;margin-bottom:12px}
   .p-photo{
     margin:0;flex:0 0 auto;width:80px;height:80px;border-radius:24px;overflow:hidden;
     background:linear-gradient(160deg,var(--accent-soft),var(--bg-deep));
@@ -115,9 +115,8 @@
     display:block;width:100%;height:100%;
     object-fit:cover;object-position:center 22%;
   }
-  .p-ident{min-width:0}
-  .profile-card .pname{font-family:var(--serif);font-size:20px;font-weight:600;margin:0;line-height:1.3}
-  .profile-card .prole{font-size:11.5px;color:var(--ink-faint);margin:5px 0 0;letter-spacing:.02em;line-height:1.55}
+  .profile-card .pname{font-family:var(--serif);font-size:21px;font-weight:600;margin:0;line-height:1.25}
+  .profile-card .prole{font-size:11.5px;color:var(--ink-faint);margin:0 0 13px;letter-spacing:.02em;line-height:1.6}
   .kv{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-top:1px dashed var(--line);font-size:12.5px}
   .kv dt{color:var(--ink-faint);margin:0;white-space:nowrap}
   .kv dd{margin:0;text-align:right;color:var(--ink)}
@@ -267,9 +266,9 @@
   @media (max-width:900px){
     .hero-grid{grid-template-columns:1fr;gap:30px}
     .profile-card{max-width:460px;width:100%}
-    .p-head{gap:15px;margin-bottom:16px}
-    .profile-card .pname{font-size:21px}
-    .profile-card .prole{font-size:12.5px;margin:4px 0 0}
+    .p-head{gap:15px;margin-bottom:13px}
+    .profile-card .pname{font-size:22px}
+    .profile-card .prole{font-size:12.5px;margin:0 0 15px}
     .kv{font-size:13.5px;padding:9px 0;gap:14px}
     .kv.big dd{font-size:19px}
     .dlv-grid{grid-template-columns:1fr}
@@ -288,8 +287,9 @@
     .hero{padding:38px 0 18px}
     section{padding:40px 0}
     .profile-card{padding:18px 18px 14px}
-    .p-head{gap:13px;margin-bottom:13px}
+    .p-head{gap:13px;margin-bottom:11px}
     .p-photo{width:72px;height:72px;border-radius:21px}
+    .profile-card .pname{font-size:20px}
     .ch-card,.offer-card,.dlv,.stat{padding:20px}
     table{min-width:0;font-size:13px}
     thead th,tbody th,tbody td{padding:11px 10px}
@@ -317,10 +317,10 @@
     .chips{gap:2mm;margin-top:16px}
     .chips li{padding:1.2mm 2.6mm;font-size:8.5pt}
     .profile-card{padding:4mm 4mm 4.5mm;border-radius:4mm}
-    .p-head{gap:3.5mm;margin-bottom:3mm}
+    .p-head{gap:3.5mm;margin-bottom:2.5mm}
     .p-photo{width:18mm;height:18mm;border-radius:5.5mm;box-shadow:none}
     .profile-card .pname{font-size:12pt}
-    .profile-card .prole{font-size:7.5pt;margin:1mm 0 0}
+    .profile-card .prole{font-size:7.5pt;margin:0 0 2.5mm}
     .kv{padding:2.5px 0;font-size:7.8pt;gap:6px}
     .kv.big dd{font-size:11.5pt}
     .contact-grid{grid-template-columns:1fr 1fr;page-break-inside:avoid;break-inside:avoid;gap:12px}
@@ -393,11 +393,9 @@
           <figure class="p-photo">
             <img id="pPhoto" src="assets/family_profile.jpg" alt="モンダ（Monda）一家の写真" width="557" height="758" decoding="async">
           </figure>
-          <div class="p-ident">
-            <p class="pname" data-i18n="card.name">モンダ（Monda）</p>
-            <p class="prole" data-i18n="card.role">旅行ブロガー ／ Instagramクリエイター</p>
-          </div>
+          <p class="pname" data-i18n="card.name">モンダ（Monda）</p>
         </div>
+        <p class="prole" data-i18n="card.role">旅行ブロガー ／ Instagramクリエイター</p>
         <dl>
           <div class="kv"><dt data-i18n="card.base.label">拠点</dt><dd data-i18n="card.base.value">韓国・ソウル</dd></div>
           <div class="kv"><dt data-i18n="card.visit.label">訪問予定</dt><dd data-i18n="card.visit.value">2027年4月 ／ 福岡</dd></div>
